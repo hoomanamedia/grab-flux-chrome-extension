@@ -103,3 +103,8 @@ Détection : variantes rattachées à leur playlist maître masquées, segments 
 ## Usage responsable
 
 Ne téléchargez que des contenus dont vous détenez les droits, qui sont sous licence libre, ou dont l'éditeur autorise le téléchargement. Respectez les conditions d'utilisation des sites.
+
+## Crédits
+
+<p align="center"><b> (2026) HOOMANA MEDIA</b> - Fait avec passion en Polynésie</p>
+
