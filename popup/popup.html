@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>GrabFlux</title>
+  <link rel="stylesheet" href="../ui/theme.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <img src="../icons/icon32.png" alt="" width="20" height="20">
+      <span class="name">GrabFlux</span>
+      <span class="count" id="count" hidden></span>
+    </div>
+    <div class="actions">
+      <button class="icon-btn" id="refreshBtn" title="Réanalyser la page" aria-label="Réanalyser la page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 4v7h-7"/></svg>
+      </button>
+      <button class="icon-btn" id="settingsBtn" title="Réglages" aria-label="Réglages" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="settings" id="settings" hidden>
+    <label class="row">
+      <span>Format par défaut</span>
+      <select id="setFormat"></select>
+    </label>
+    <label class="row">
+      <span>Connexions simultanées</span>
+      <span class="range"><input type="range" id="setConcurrency" min="1" max="16" step="1"><output id="concurrencyOut"></output></span>
+    </label>
+    <label class="row">
+      <span>Sous-dossier de Téléchargements</span>
+      <input type="text" id="setSubfolder" placeholder="(aucun)" maxlength="60" spellcheck="false">
+    </label>
+    <label class="row check">
+      <input type="checkbox" id="setSaveAs">
+      <span>Demander où enregistrer chaque fichier</span>
+    </label>
+    <label class="row check">
+      <input type="checkbox" id="setShowAudio">
+      <span>Lister aussi les fichiers audio</span>
+    </label>
+  </section>
+
+  <div class="notice" id="notice" hidden></div>
+  <main class="list" id="list" aria-live="polite"></main>
+
+  <footer class="foot">
+    <button class="link" id="managerBtn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+      Gestionnaire de téléchargements
+    </button>
+    <span class="toast" id="toast" role="status"></span>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
