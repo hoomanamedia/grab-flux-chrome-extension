@@ -100,12 +100,6 @@ Banc de test local (serveur Node avec plages d'octets et chemins protégés par 
 
 Détection : variantes rattachées à leur playlist maître masquées, segments `.ts`/`.m4s` ignorés, liste vidée au changement de page.
 
-## Publication sur le Chrome Web Store
-
-- Retirer toute mention promotionnelle de YouTube (interdit par le programme).
-- `@ffmpeg/core` est sous **GPL-2.0-or-later** : distribuer l'extension sous une licence compatible GPL et publier son code source.
-- Justifier dans la fiche les permissions `webRequest` et `<all_urls>` (détection des médias sur toutes les pages) et `declarativeNetRequest` (en-têtes Referer des CDN).
-
 ## Usage responsable
 
 Ne téléchargez que des contenus dont vous détenez les droits, qui sont sous licence libre, ou dont l'éditeur autorise le téléchargement. Respectez les conditions d'utilisation des sites.
